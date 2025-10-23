@@ -1,0 +1,25 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Custom Classes for Animated BG */
+.animated-bg {
+  position: fixed;
+  inset: 0;
+  z-index: 0;
+  pointer-events: none;
+}
+.animated-gradient {
+  position: absolute;
+  width: 100vw;
+  height: 100vh;
+  background: linear-gradient(120deg, #232359 0%, #3255a3 50%, #22d3ee 100%);
+  background-size: 300% 300%;
+  animation: gradient-move 24s ease-in-out infinite;
+  opacity: 0.33;
+}
+
+@keyframes gradient-move {
+  0%, 100% { background-position: 0 50%; }
+  50%      { background-position: 100% 50%; }
+}
